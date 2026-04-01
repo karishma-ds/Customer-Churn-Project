@@ -6,26 +6,26 @@
 online_retail_project/
 │
 ├── data/
-│   ├── Online Retail.xlsx        ← Raw data (ithe tha)
-│   ├── clean_data.parquet        ← Step 1 output
-│   └── rfm_features.parquet      ← Step 2 output
+│   ├── Online Retail.xlsx        
+│   ├── clean_data.parquet        
+│   └── rfm_features.parquet      
 │
 ├── src/
-│   ├── data_preprocessing.py     ← Step 1: Clean data
-│   ├── feature_engineering.py    ← Step 2: RFM + churn label
-│   └── eda.py                    ← Step 3: All plots
+│   ├── data_preprocessing.py    
+│   ├── feature_engineering.py    
+│   └── eda.py                    
 │
 ├── models/
-│   ├── model.pkl                 ← Trained Random Forest
-│   ├── scaler.pkl                ← StandardScaler
-│   └── features.pkl              ← Feature names
+│   ├── model.pkl                 
+│   ├── scaler.pkl                
+│   └── features.pkl              
 │
-├── plots/                        ← EDA charts save hota ithe
+├── plots/                        
 │
 ├── notebooks/
-│   └── exploration.ipynb         ← Tumchi original notebook
+│   └── exploration.ipynb         
 │
-├── train_model.py                ← Step 4: Model training
-├── run_pipeline.py               ← Ek click — sab kahi run hote!
-├── app.py                        ← Streamlit dashboard
+├── train_model.py                
+├── run_pipeline.py                
+├── app.py                        
 └── requirements.txt
