@@ -29,39 +29,3 @@ online_retail_project/
 ├── run_pipeline.py               ← Ek click — sab kahi run hote!
 ├── app.py                        ← Streamlit dashboard
 └── requirements.txt
-```
-
-## Setup
-
-```bash
-pip install -r requirements.txt
-```
-
-## Run Kasa Karaychay
-
-### Option A — Ek command (recommended)
-```bash
-python run_pipeline.py
-```
-
-### Option B — Step by step
-```bash
-python src/data_preprocessing.py    # Clean data → parquet
-python src/feature_engineering.py   # RFM features → parquet
-python src/eda.py                   # Plots → plots/ folder
-python train_model.py               # Model → models/ folder
-```
-
-### Step 5 — Dashboard
-```bash
-streamlit run app.py
-```
-
-## Why Parquet?
-
-| | CSV | Parquet |
-|--|--|--|
-| File size | 45 MB | ~8 MB |
-| Read speed | Slow | 3–5x fast |
-| Data types | Lost (datetime string banto) | Preserved exactly |
-| Industry standard | Nahi | Hoy |
